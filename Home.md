@@ -1,4 +1,4 @@
 Welcome to the bookmyshow wiki!
 
-![Summary document](https://github.com/guneetbh/bookmyshow/Documents/Booking_Platform Problem.pptx)
+[Summary of Booking Platform Implemetation](https://github.com/guneetbh/bookmyshow/blob/main/Documents/Booking_Platform_Problem.pptx)
 
