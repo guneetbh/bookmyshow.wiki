@@ -4,7 +4,7 @@ Welcome to the bookmyshow wiki!
 
 [High Level Design](https://github.com/guneetbh/bookmyshow/blob/main/images/BMS-HLD.png)
 
-
+[Low Level Class Diagram](https://github.com/guneetbh/bookmyshow/blob/main/images/BMS-ClassDiagram.png)
 
 [Entity Relationship Diagram](https://github.com/guneetbh/bookmyshow/blob/main/images/BMS-ER.png)
 
