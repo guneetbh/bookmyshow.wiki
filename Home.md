@@ -1,3 +1,3 @@
 Welcome to the bookmyshow wiki!
 
-Lint to class diagram -> ![Alt](images/BMS-ClassDiagram.png)
+![Summary document](Documents/Booking Platform Problem.pptx)
